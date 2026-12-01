@@ -1,0 +1,29 @@
+HP Smart Alternative (HSA) Licence
+
+Copyright (c) 2026 Othniel Anthony / Circuit & Ink. All rights reserved.
+
+This licence covers HSA versions released after 0.18.20. Versions up to and
+including 0.18.20 were released under the MIT Licence, which still applies to
+the copies received under it.
+
+1. Use. You may download HSA from its official release page and install and use
+   it free of charge, for personal or business purposes, on computers that you
+   own or manage.
+
+2. Restrictions. Without the copyright holder's written permission you may not
+   redistribute, re-upload, sell, rent, sublicense or bundle HSA; modify it or
+   make works derived from it; or reverse engineer, decompile or disassemble it,
+   except where the law gives you that right despite this restriction.
+
+3. Third-party components. HSA includes components made by others, which remain
+   under their own licences (see THIRD-PARTY-NOTICES.md). Nothing in this licence
+   limits any right those licences give you.
+
+4. No warranty. HSA is provided "as is", without warranty of any kind, express or
+   implied, including the warranties of merchantability, fitness for a particular
+   purpose and non-infringement. Maintenance operations, such as resetting ink
+   counters, change your printer and may affect its warranty. You use them at
+   your own risk.
+
+5. Liability. To the extent the law allows, the copyright holder is not liable for
+   any claim, damages or other liability arising from HSA or from its use.
