@@ -22,10 +22,23 @@ The installers are the manufacturers' own files, unchanged, and are too large fo
 
 | Printer | File | Size | SHA-256 |
 |---|---|---|---|
+| L3110 | [Epson.L3110.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Epson.L3110.exe) | 68 MB | `c75103c8a9e775d4c1a163e36a5318ef99831eb6a6a860e4ec794f47f8570357` |
+| L3150 | [Epson.L3150.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Epson.L3150.exe) | 68 MB | `51911b41cbe098178e35e25ff6c21f02c73f8ab1cfb5ddd176f157dd72d6a23a` |
+| L3210 | [Epson.L3210.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Epson.L3210.exe) | 72 MB | `986a9389089f06262e3183018140c8b59e50edb4a7ca665526e14f03326604b7` |
+| L3250 | [Epson.L3250.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Epson.L3250.exe) | 72 MB | `01c458aa1eef08f555eed0f3051effb9f4d14cc2cacd91afd6c217292299e315` |
 | L5190 | [Epson.L5190.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Epson.L5190.exe) | 68 MB | `185d315cc3aad390b23577da0a208646a5ad34294129f46c67d65eef7dae00f9` |
+
+## Brother
+
+HSA needs Brother's own driver to read a Brother printer's waste ink counters and to see when a cleaning finishes: with Windows' generic driver the printer answers no questions over USB. After installing, switch the printer off and on.
+
+| Printer | File | Size | SHA-256 |
+|---|---|---|---|
+| MFC-J1205W | [Brother.MFC-J1205W.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Brother.MFC-J1205W.exe) | 283 MB | `64d687d1ab1e835e78954901aaaebe099fc75c6f108a6a92d70847d1e03b69ad` |
+| MFC-J6955DW | [Brother.MFC-J6955DW.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Brother.MFC-J6955DW.exe) | 296 MB | `c88c4ac556c1bb5da57636f1cd89e94f04aa8f4e79955ac326a05fc49e0ee49a` |
 
 ## Notes
 
 - The version number in a file name is the version of the manufacturer's installer, as it was named when it was added here.
 - A driver that is not listed for your printer can usually be found on the manufacturer's support site.
-- The drivers are the property of their manufacturers (HP Inc., Seiko Epson) and are under their licences. HSA is an independent project and is not affiliated with them.
+- The drivers are the property of their manufacturers (HP Inc., Seiko Epson, Brother Industries) and are under their licences. HSA is an independent project and is not affiliated with them.
