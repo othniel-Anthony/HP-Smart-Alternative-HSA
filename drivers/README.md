@@ -22,6 +22,7 @@ The installers are the manufacturers' own files, unchanged, and are too large fo
 
 | Printer | File | Size | SHA-256 |
 |---|---|---|---|
+| ET-4800 | [Epson.ET-4800.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Epson.ET-4800.exe) | 14 MB | `b299b9a47f87eed4bbcd0979033152a60b9bd8b733b571f50f63057e630b1622` |
 | L3110 | [Epson.L3110.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Epson.L3110.exe) | 68 MB | `c75103c8a9e775d4c1a163e36a5318ef99831eb6a6a860e4ec794f47f8570357` |
 | L3150 | [Epson.L3150.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Epson.L3150.exe) | 68 MB | `51911b41cbe098178e35e25ff6c21f02c73f8ab1cfb5ddd176f157dd72d6a23a` |
 | L3210 | [Epson.L3210.exe](https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/download/drivers/Epson.L3210.exe) | 72 MB | `986a9389089f06262e3183018140c8b59e50edb4a7ca665526e14f03326604b7` |
