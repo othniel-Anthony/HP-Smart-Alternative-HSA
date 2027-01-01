@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HP Smart Alternative (HSA) — Free Windows Printer, Scanner &amp; Epson Reset App</title>
+  <meta name="description" content="Free HP Smart alternative for Windows 10 and Windows 11 with no HP account required. Print, scan to searchable PDF with OCR, copy, clean HP/Canon/Brother/Epson printheads, and reset Epson waste-ink counters.">
+  <link rel="canonical" href="https://othniel-anthony.github.io/HP-Smart-Alternative-HSA/">
+  <link rel="icon" type="image/png" href="icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HP Smart Alternative (HSA) — No-Account Printer &amp; Scanner App for Windows">
+  <meta property="og:description" content="Print, scan to searchable PDF, copy, and run HP, Epson, Canon &amp; Brother maintenance — including free Epson waste-ink counter reset — in one single-file Windows exe.">
+  <meta property="og:url" content="https://othniel-anthony.github.io/HP-Smart-Alternative-HSA/">
+  <meta property="og:image" content="https://othniel-anthony.github.io/HP-Smart-Alternative-HSA/screenshots/home-dark.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "HP Smart Alternative (HSA)",
+        "alternateName": ["HSA", "HP Smart Alternative"],
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "softwareVersion": "0.18.37",
+        "url": "https://othniel-anthony.github.io/HP-Smart-Alternative-HSA/",
+        "downloadUrl": "https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/latest",
+        "screenshot": "https://othniel-anthony.github.io/HP-Smart-Alternative-HSA/screenshots/home-dark.png",
+        "image": "https://othniel-anthony.github.io/HP-Smart-Alternative-HSA/icon.png",
+        "description": "A free Windows 10/11 alternative to HP Smart that requires no HP account. Print PDFs and photos, scan to searchable PDF with OCR, copy, check ink levels, clean HP/Epson/Canon/Brother printheads, and reset Epson waste-ink counters.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Othniel Anthony"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does HP Smart Alternative (HSA) require an HP account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. HSA runs locally on Windows 10 and Windows 11 and talks directly to your printer over Wi-Fi, Ethernet, or USB with no HP account or cloud login."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can HSA reset Epson Service Required waste-ink counters for free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Over USB, HSA reads and resets Epson waste-ink pad counters for roughly 1,450 Epson models using the built-in Apache-2.0 EWR database, with automatic memory backup and undo. Clean or replace the waste ink pads before resetting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which printer brands work with HSA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "HSA prints and scans with most network (IPP/eSCL) and Windows-driver printers from HP, Epson, Canon, Brother, and other brands, plus dedicated maintenance tools for HP, Epson, Canon, and Brother."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is HSA free for Windows 10 and Windows 11?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. HSA is free to download and use as a single self-contained Windows x64 executable with optional per-user install and SHA-256 verified auto-updates."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg: #0f1115; --card: #171a21; --border: #262b36; --text: #eef1f6; --muted: #a3adbf; --accent: #cd2e2d; --accent-hover: #e03a39; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f7f8fa; --card: #ffffff; --border: #e2e6ee; --text: #151821; --muted: #4c5566; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; color: var(--text); }
+    .brand img { width: 36px; height: 36px; border-radius: 8px; }
+    .hero { padding: 40px 0 28px; }
+    h1 { font-size: clamp(28px, 4.5vw, 42px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.02em; }
+    .lead { font-size: 18px; color: var(--muted); max-width: 720px; margin: 0 0 24px; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn { display: inline-block; padding: 12px 22px; border-radius: 8px; font-weight: 600; background: var(--accent); color: #fff; }
+    .btn:hover { background: var(--accent-hover); text-decoration: none; }
+    .btn-ghost { background: transparent; border: 1px solid var(--border); color: var(--text); }
+    .btn-ghost:hover { border-color: var(--muted); background: transparent; }
+    .meta { font-size: 13px; color: var(--muted); margin-top: 10px; }
+    .shot { width: 100%; border-radius: 12px; border: 1px solid var(--border); margin: 28px 0 12px; display: block; }
+    h2 { font-size: 24px; margin: 40px 0 14px; letter-spacing: -0.01em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+    .card h3 { margin: 0 0 6px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    details { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; margin-bottom: 10px; }
+    summary { font-weight: 600; cursor: pointer; }
+    details p { margin: 10px 0 0; color: var(--muted); font-size: 14.5px; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13.5px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><img src="icon.png" alt="HSA logo">HP Smart Alternative (HSA)</a>
+      <nav><a href="https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA">GitHub</a> &middot; <a href="https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/latest">Download</a></nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Free HP Smart Alternative for Windows &mdash; No HP Account Needed</h1>
+        <p class="lead">Print, scan to searchable PDF with OCR, copy, check ink levels, clean printheads, and reset Epson waste-ink counters from one fast single-file Windows app. Works with HP, Epson, Canon, Brother, and any standard Windows or IPP printer.</p>
+        <div class="cta">
+          <a class="btn" href="https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/releases/latest">Download Latest Release (Windows x64)</a>
+          <a class="btn btn-ghost" href="https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA">View on GitHub</a>
+        </div>
+        <p class="meta">Windows 10 (1809+) &amp; Windows 11 &bull; Single portable <code>.exe</code> &bull; SHA-256 verified updates &bull; Free</p>
+        <img class="shot" src="screenshots/home-dark.png" alt="HP Smart Alternative (HSA) home screen showing printer status, ink levels, and quick actions">
+      </section>
+
+      <section>
+        <h2>What HSA Does</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Print PDFs &amp; Photos</h3>
+            <p>Drop in PDFs or images with live preview, duplex, colour/B&amp;W, scaling, and page ranges. Prints via your Windows driver or directly over IPP (network and USB).</p>
+          </article>
+          <article class="card">
+            <h3>Scan to Searchable PDF (OCR)</h3>
+            <p>Flatbed and duplex feeder scanning with auto-crop, deskew, page reorder, text &amp; signature overlay, searchable PDF export, and one-click Windows OCR copy.</p>
+          </article>
+          <article class="card">
+            <h3>Copy &amp; ID Card Mode</h3>
+            <p>Scan and print in one step with copies, colour, quality, and scaling &mdash; including two-sided ID card copy onto a single page.</p>
+          </article>
+          <article class="card">
+            <h3>Epson Waste-Ink Reset &amp; Ink Charge</h3>
+            <p>Over USB: free waste-ink counter reset ("Service required") for ~1,450 Epson models with memory backup &amp; undo, nozzle check, 3-level cleaning, and Ink charge.</p>
+          </article>
+          <article class="card">
+            <h3>HP, Canon &amp; Brother Maintenance</h3>
+            <p>HP ink levels, printhead cleaning &amp; alignment (network or USB); Canon cleaning &amp; nozzle checks; Brother ink levels, waste counters &amp; head cleaning.</p>
+          </article>
+          <article class="card">
+            <h3>One-Click Shortcuts &amp; USB Web Page</h3>
+            <p>Save repeat scan/copy workflows as one-click cards, monitor queues and ink levels, and open your printer's embedded web page over Wi-Fi or USB.</p>
+          </article>
+        </div>
+        <img class="shot" src="screenshots/scan-light.png" alt="HP Smart Alternative (HSA) scanning workspace with page strip and OCR options" loading="lazy">
+      </section>
+
+      <section>
+        <h2>Frequently Asked Questions</h2>
+        <details open>
+          <summary>Does HSA require an HP account or subscription?</summary>
+          <p>No. HSA talks directly to your printer on your local network or USB cable with no HP account, cloud login, or Instant Ink requirement.</p>
+        </details>
+        <details>
+          <summary>How does the free Epson waste-ink counter reset work?</summary>
+          <p>Connect your Epson printer by USB and open <em>Epson maintenance</em>. HSA backs up your printer's memory, resets the waste-ink counter using the built-in ~1,450-model EWR database, verifies the write, and offers an <em>Undo last reset</em> button. Clean or replace the waste pads first so ink cannot leak.</p>
+        </details>
+        <details>
+          <summary>Why does Windows SmartScreen warn on first run?</summary>
+          <p>The executable is not code-signed yet. Click <em>More info &rarr; Run anyway</em>, or use the included <code>Install-HSA.ps1</code> script in the zip release. Every release ships with <code>SHA256SUMS.txt</code> so you can verify the download.</p>
+        </details>
+        <details>
+          <summary>Which printers are supported?</summary>
+          <p>Most network (IPP / eSCL) and Windows-driver printers from HP, Epson, Canon, Brother, and others made in the last decade. See the <a href="https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/tree/main/drivers">driver downloads list</a> if you need a manufacturer USB driver.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made by Othniel Anthony / Circuit &amp; Ink. Independent project, not affiliated with HP Inc., Seiko Epson, Canon, or Brother. <a href="https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/blob/main/LICENSE">Licence</a> &middot; <a href="https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/blob/main/THIRD-PARTY-NOTICES.md">Third-party notices</a> &middot; <a href="https://github.com/othniel-Anthony/HP-Smart-Alternative-HSA/issues">Report an issue</a></p>
+    </footer>
+  </div>
+</body>
+</html>

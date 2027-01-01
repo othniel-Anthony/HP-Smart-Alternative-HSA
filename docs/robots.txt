@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://othniel-anthony.github.io/HP-Smart-Alternative-HSA/sitemap.xml
