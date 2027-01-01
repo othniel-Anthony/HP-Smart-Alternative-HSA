@@ -107,4 +107,4 @@ HSA is free to use. It is not open source: all rights are reserved, and you may 
 
 This is an independent project. It isn't made by, affiliated with or endorsed by HP Inc. "HP", the HP logo and "HP Smart" are trademarks of HP Inc. The app icon is based on the HP logo and is here for personal use; it is not covered by the licence above.
 
-Made by Othniel Anthony / Circuit & Ink.
+Made by Othniel Anthony / [Circuit & Ink](https://circuitink.tech).
